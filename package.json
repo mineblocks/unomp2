@@ -1,0 +1,63 @@
+{
+  "name": "unified-node-open-mining-portal",
+  "version": "2.0.0",
+  "description": "An extremely efficient, highly scalable, all-in-one, easy to setup cryptocurrency mining pool",
+  "keywords": [
+    "stratum",
+    "mining",
+    "pool",
+    "server",
+    "poolserver",
+    "bitcoin",
+    "litecoin",
+    "scrypt",
+    "merged",
+    "multipool",
+    "multicoin"
+  ],
+  "homepage": "https://github.com/Sandokaaan/unomp2",
+  "bugs": {
+    "url": "https://github.com/Sandokaaan/unomp2/issues"
+  },
+  "license": "GPL-2.0",
+  "contributors": [
+    "vekexasia",
+    "TheSeven",
+    "ahmed",
+    "zone117x",
+    "elitemobb",
+    "altnuts",
+    "infernoman",
+    "sigwo"
+  ],
+  "main": "init.js",
+  "bin": {
+    "block-notify": "./scripts/blockNotify.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sandokaaan/unomp2.git"
+  },
+  "dependencies": {
+    "async": "^3.2.6",
+    "body-parser": "^1.20.3",
+    "colors": "^1.4.0",
+    "compression": "^1.7.5",
+    "dateformat": "^5.0.3",
+    "dot": "^1.1.3",
+    "express": "^4.21.2",
+    "extend": "^3.0.2",
+    "lodash": "^4.17.21",
+    "log4js": "^6.9.1",
+    "mysql": "^2.18.1",
+    "newrelic": "^12.9.0",
+    "node-json-minify": "^3.0.0",
+    "node-watch": "^0.4.1",
+    "nonce": "^1.0.4",
+    "redis": "^3.1.2",
+    "stratum-pool": "git+https://github.com/Sandokaaan/node-stratum-pool.git"
+  },
+  "engines": {
+    "node": ">=v22.0.0"
+  }
+}
